@@ -13,7 +13,7 @@ target_include_directories(fastops
         ${CMAKE_CURRENT_SOURCE_DIR}/cpp/include
 )
 
-target_link_libraries(fastops PRIVATE Eigen::Eigen)
+target_link_libraries(fastops PRIVATE Eigen3::Eigen)
 
 target_compile_features(fastops PRIVATE cxx_std_17)
 
